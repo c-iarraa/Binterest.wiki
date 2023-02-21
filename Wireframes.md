@@ -3,7 +3,7 @@
 <img width="1436" alt="Screen Shot 2023-02-21 at 9 37 51 AM" src="https://user-images.githubusercontent.com/107008372/220419761-f156908f-9ca9-4fd8-bfdf-6be6428408d7.png">
 
 
-# Create a Pin Board Page
+# Create a Pin Board Modal
 
 <img width="1433" alt="Screen Shot 2023-02-21 at 9 39 36 AM" src="https://user-images.githubusercontent.com/107008372/220419781-d90d7110-3cf3-40de-b149-9e77a601836b.png">
 
