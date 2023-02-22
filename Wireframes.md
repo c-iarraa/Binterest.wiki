@@ -1,3 +1,13 @@
+# Login Modal
+
+<img width="1426" alt="Screen Shot 2023-02-22 at 8 05 11 AM" src="https://user-images.githubusercontent.com/107008372/220684376-26b2c91d-963f-4556-94a0-0ea14a9fea56.png">
+
+
+# Signup Modal
+
+<img width="1440" alt="Screen Shot 2023-02-22 at 8 04 44 AM" src="https://user-images.githubusercontent.com/107008372/220684801-2dc91bf7-2b84-4bff-92b5-e9805ac0c8f9.png">
+
+
 # Create a Pin Page
 
 <img width="1436" alt="Screen Shot 2023-02-21 at 9 37 51 AM" src="https://user-images.githubusercontent.com/107008372/220419761-f156908f-9ca9-4fd8-bfdf-6be6428408d7.png">
