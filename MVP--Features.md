@@ -32,10 +32,12 @@ Binterest, is a website for visual discovery engine for finding ideas, inspirati
 * Comment owners can the ability to delete their comments.
 * Any user can view all comments on pins.
 
-## 5. Search Bar
 
-* All users & nonusers can use search bar
-* Users & nonusers can view a list of search results
+## 5. User Profile
+
+* An authorized, logged in user can view their account.
+* Logged in users can edit information on their account.
+* logged in users can delete their account
 
 
 ***
@@ -48,9 +50,9 @@ Binterest, is a website for visual discovery engine for finding ideas, inspirati
 * Logged in Users can upload an image with their pin
 * Logged in Users can upload a profile image
 
-## 2. User Profile
+## 2. Search Bar
 
-* An authorized, logged in user can view their account.
-
+* All users & nonusers can use search bar
+* Users & nonusers can view a list of search results
 
 
