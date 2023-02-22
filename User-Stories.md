@@ -55,6 +55,7 @@
        * I have the ability to create a pin board with pins 
     * When I'm on the '/users/:id' page: 
        * I am able to view the boards I have made 
-       * I have the ability to update pin boards 
+       * I can click 'edit' to update my pin boards
+           * So I can keep my pin boards up to date
        * I have the option to delete pin boards I no longer want 
 
