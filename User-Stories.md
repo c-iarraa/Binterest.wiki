@@ -41,16 +41,20 @@
 
 ### Pins
 * As a registered user, I want to be able to easily create and view pins 
-    * I have access to the pins page on the home page
-    * I am given the option to create a pin
-    * I can update information on the pin I created
-    * I can deleted pins that I have made as the pin owner
-    * I can view all the pins I have made 
+    * When I'm on the '/' (home) page:
+        * I have access to the pins page on the home page
+        * I am given the option to create a pin
+    * When I'm on the '/userd/:id' page: 
+        * I can update information on the pin I created
+        * I can deleted pins that I have made as the pin owner
+        * I can view all the pins I have made 
 
 ### Pin Boards
 * As a registered user, I would like to make pin boards
-   * I have the ability to create a pin board with pins 
-   * I am able to view the boards I have made 
-   * I have the ability to update pin boards 
-   * I have the option to delete pin boards I no longer want 
+    * When I'm on the '/' (home) page:
+       * I have the ability to create a pin board with pins 
+    * When I'm on the '/users/:id' page: 
+       * I am able to view the boards I have made 
+       * I have the ability to update pin boards 
+       * I have the option to delete pin boards I no longer want 
 
